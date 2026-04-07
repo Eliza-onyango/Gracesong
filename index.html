@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Grace Song Ministries | Love in Action</title>
+    <!-- Tailwind CSS v3 + Google Fonts + Font Awesome Icons -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        body {
+            background: #fefefe;
+            scroll-behavior: smooth;
+        }
+        /* Theme colors: #0594b2 (teal), #c3d151 (lime/gold), gold accent */
+        .theme-teal { color: #0594b2; }
+        .theme-teal-bg { background-color: #0594b2; }
+        .theme-teal-border { border-color: #0594b2; }
+        .theme-lime { color: #c3d151; }
+        .theme-lime-bg { background-color: #c3d151; }
+        .theme-lime-border { border-color: #c3d151; }
+        .btn-primary {
+            transition: all 0.2s ease;
+            background-color: #0594b2;
+        }
+        .btn-primary:hover {
+            background-color: #047a94;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px -5px rgba(5, 148, 178, 0.4);
+        }
+        .btn-outline-teal {
+            border: 2px solid #0594b2;
+            color: #0594b2;
+            transition: all 0.2s ease;
+        }
+        .btn-outline-teal:hover {
+            background-color: #0594b2;
+            color: white;
+            transform: translateY(-2px);
+        }
+        .card-hover {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -12px rgba(0, 0, 0, 0.1);
+        }
+        .scripture-quote {
+            border-left: 4px solid #c3d151;
+        }
+        .nav-blur {
+            backdrop-filter: blur(8px);
+            background-color: rgba(255, 255, 255, 0.92);
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+        }
+        .event-date {
+            background-color: #0594b2;
+            color: white;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation (sticky, simple) with logo -->
+    <nav class="sticky top-0 z-50 w-full nav-blur border-b border-teal-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 py-3 flex flex-wrap justify-between items-center">
+            <!-- Logo + text: using the logo image provided + theme colors -->
+            <div class="flex items-center space-x-3">
+                <!-- Actual logo image (using the attached logo concept) -->
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%230594b2'/%3E%3Cpath d='M50 20 L65 45 L58 45 L58 70 L42 70 L42 45 L35 45 Z' fill='%23c3d151'/%3E%3Ccircle cx='50' cy='35' r='6' fill='%23ffffff'/%3E%3Ctext x='50' y='88' text-anchor='middle' font-size='10' fill='white' font-weight='bold'%3EGRACE%3C/text%3E%3C/svg%3E" alt="Grace Song Ministries Logo" class="w-12 h-12 rounded-full shadow-md">
+                <div>
+                    <h1 class="text-xl font-extrabold tracking-tight text-gray-800">Grace Song <span style="color:#0594b2;">Ministries</span></h1>
+                    <p class="text-[11px] font-medium text-gray-500 -mt-0.5">Love in action · James 1:27</p>
+                </div>
+            </div>
+            <!-- social links (simple nav) -->
+            <div class="flex items-center gap-4 text-gray-600">
+                <a href="#" class="hover:text-[#0594b2] transition text-xl"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/" class="hover:text-[#0594b2] transition text-xl"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.youtube.com/" class="hover:text-[#0594b2] transition text-xl"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.tiktok.com/@gracesong.ministr" target="_blank" class="hover:text-[#0594b2] transition text-xl"><i class="fab fa-tiktok"></i></a>
+                <a href="#partner" class="hidden sm:inline-block bg-[#c3d151] hover:bg-[#b0bf3e] text-gray-800 text-sm font-semibold px-4 py-1.5 rounded-full transition">Partner</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO Section (with mission and key verses) -->
+    <section class="gradient-bg w-full py-16 md:py-24 relative overflow-hidden">
+        <div class="absolute right-0 top-0 w-64 h-64 bg-[#c3d151]/20 rounded-full blur-3xl -z-0"></div>
+        <div class="absolute left-0 bottom-0 w-80 h-80 bg-[#0594b2]/10 rounded-full blur-3xl -z-0"></div>
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="flex-1 text-center lg:text-left">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-gray-800 leading-tight">
+                        Love that <span style="color:#0594b2;">moves.</span><br>Faith that <span style="color:#c3d151;">acts.</span>
+                    </h1>
+                    <p class="text-gray-600 text-lg md:text-xl mt-6 max-w-2xl mx-auto lg:mx-0">
+                        Visiting orphans, embracing widows, empowering street children, and sharing worship experiences — because genuine faith changes everything.
+                    </p>
+                    <div class="mt-8 flex flex-wrap gap-4 justify-center lg:justify-start">
+                        <a href="#partner" class="btn-primary text-white px-8 py-3 rounded-full font-semibold shadow-md flex items-center gap-2 transition"><i class="fas fa-heart"></i> Partner With Us</a>
+                        <a href="#whatwedo" class="btn-outline-teal px-8 py-3 rounded-full font-semibold transition">Our Mission</a>
+                    </div>
+                    <!-- scripture highlight -->
+                    <div class="mt-10 scripture-quote pl-5 py-2 max-w-md mx-auto lg:mx-0 bg-white/70 rounded-r-xl">
+                        <p class="text-gray-700 text-sm italic"><i class="fas fa-bible" style="color:#0594b2; margin-right:8px;"></i> “But love others, visit the orphans, visit the prisoners, visit the widows...” — James 1:27</p>
+                    </div>
+                </div>
+                <div class="flex-1 flex justify-center">
+                    <div class="relative w-72 h-72 md:w-80 md:h-80 rounded-full bg-gradient-to-br from-[#c3d151]/30 to-[#0594b2]/20 flex items-center justify-center shadow-2xl">
+                        <div class="w-56 h-56 md:w-64 md:h-64 rounded-full bg-white/80 backdrop-blur-sm flex flex-col items-center justify-center shadow-lg">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%230594b2'/%3E%3Cpath d='M50 20 L65 45 L58 45 L58 70 L42 70 L42 45 L35 45 Z' fill='%23c3d151'/%3E%3Ccircle cx='50' cy='35' r='6' fill='%23ffffff'/%3E%3Ctext x='50' y='88' text-anchor='middle' font-size='10' fill='white' font-weight='bold'%3EGRACE%3C/text%3E%3C/svg%3E" alt="Logo" class="w-28 h-28 mb-2">
+                            <p class="text-gray-700 font-bold mt-3 text-center px-3">Grace Song<br><span class="text-sm font-normal">Young hearts · Kingdom impact</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHAT WE DO Section + core identity -->
+    <section id="whatwedo" class="py-20 px-5 sm:px-8 max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+            <span class="text-[#0594b2] font-semibold tracking-wide text-sm uppercase bg-[#c3d151]/20 px-4 py-1 rounded-full">Our calling</span>
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mt-4">What We Do</h2>
+            <div class="w-20 h-1 mx-auto mt-4 rounded-full" style="background-color:#c3d151;"></div>
+            <p class="text-gray-600 mt-5 text-lg">We are a group of passionate youths using worship, practical love, and evangelism to transform our community.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- card 1: orphans & street children -->
+            <div class="bg-white rounded-2xl shadow-md p-6 card-hover border border-teal-100">
+                <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-5" style="background-color:#c3d151/20;">
+                    <i class="fas fa-child text-2xl" style="color:#0594b2;"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800">Visit Orphans & Street Children</h3>
+                <p class="text-gray-600 mt-2 leading-relaxed">We regularly visit orphanages, spend time with street children, offering food, clothing, mentorship and most importantly — the love of Christ.</p>
+                <div class="mt-4 text-sm font-medium" style="color:#0594b2;"><i class="fas fa-heart mr-1"></i> James 1:27</div>
+            </div>
+            <!-- card 2: widows & widowers, less fortunate -->
+            <div class="bg-white rounded-2xl shadow-md p-6 card-hover border border-teal-100">
+                <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-5" style="background-color:#c3d151/20;">
+                    <i class="fas fa-hand-sparkles text-2xl" style="color:#0594b2;"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800">Support Widows & Vulnerable</h3>
+                <p class="text-gray-600 mt-2 leading-relaxed">We reach out to widows, widowers, and the less fortunate — providing essentials, emotional care and prayer, reminding them they are not forgotten.</p>
+                <div class="mt-4 text-sm font-medium" style="color:#0594b2;"><i class="fas fa-bible mr-1"></i> James 1:27 · Hebrews 13:3</div>
+            </div>
+            <!-- card 3: worship & evangelism -->
+            <div class="bg-white rounded-2xl shadow-md p-6 card-hover border border-teal-100">
+                <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-5" style="background-color:#c3d151/20;">
+                    <i class="fas fa-music text-2xl" style="color:#0594b2;"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800">Worship & Evangelism</h3>
+                <p class="text-gray-600 mt-2 leading-relaxed">Through singing, worship experiences and outreach events, we share hope. Our gatherings empower souls and proclaim God's love in action.</p>
+                <div class="mt-4 text-sm font-medium" style="color:#0594b2;"><i class="fas fa-praying-hands mr-1"></i> Psalm 96:1 · Evangelism</div>
+            </div>
+        </div>
+
+        <!-- extra motto block and James 2:17 -->
+        <div class="mt-16 rounded-2xl p-6 md:p-8 flex flex-wrap items-center justify-between gap-6" style="background: linear-gradient(135deg, #e6f7fa 0%, #fef9e6 100%);">
+            <div class="flex items-center gap-4">
+                <i class="fas fa-quote-left text-3xl" style="color:#0594b2;"></i>
+                <div>
+                    <p class="text-gray-700 text-lg font-semibold italic">"Faith by itself, if it is not accompanied by action, is dead."</p>
+                    <p class="text-gray-500 font-medium">— James 2:17 (our motto)</p>
+                </div>
+            </div>
+            <div class="bg-white/70 rounded-full px-6 py-2 shadow-inner">
+                <p class="font-bold" style="color:#0594b2;"><i class="fas fa-users"></i> Young · Bold · Compassionate</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About us / who we are -->
+    <section class="bg-gray-50 py-16 px-5 sm:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="order-2 lg:order-1">
+                    <span class="text-[#0594b2] font-semibold text-sm uppercase tracking-wider">Who we are</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mt-2">Grace Song Ministries</h2>
+                    <div class="w-16 h-1 my-4 rounded-full" style="background-color:#c3d151;"></div>
+                    <p class="text-gray-600 leading-relaxed mt-2">We are a vibrant community of young believers committed to making our community and people around us better. Through acts of mercy, worship experiences, and evangelism, we live out the Gospel practically. Our heartbeat is Hebrews 13:1 — <span class="font-semibold" style="color:#0594b2;">"Let brotherly love continue."</span> We visit prisoners, comfort the broken, and empower street children to see their God-given worth.</p>
+                    <div class="mt-6 space-y-2">
+                        <div class="flex items-start gap-3"><i class="fas fa-check-circle mt-1" style="color:#0594b2;"></i><span>Visiting orphanages monthly & supplying needs</span></div>
+                        <div class="flex items-start gap-3"><i class="fas fa-check-circle mt-1" style="color:#0594b2;"></i><span>Widow/widower outreach: food, prayer, fellowship</span></div>
+                        <div class="flex items-start gap-3"><i class="fas fa-check-circle mt-1" style="color:#0594b2;"></i><span>Street children mentorship & skills empowerment</span></div>
+                        <div class="flex items-start gap-3"><i class="fas fa-check-circle mt-1" style="color:#0594b2;"></i><span>Open-air worship & evangelism concerts</span></div>
+                    </div>
+                    <!-- James 1:21-27 reminder -->
+                    <div class="mt-8 bg-white p-5 rounded-xl shadow-sm border-l-8" style="border-left-color: #c3d151;">
+                        <i class="fas fa-leaf text-xl mr-2" style="color:#0594b2;"></i>
+                        <p class="text-gray-700 inline font-medium">James 1:27:</p>
+                        <p class="text-gray-600 text-sm mt-1 italic">"Religion that God our Father accepts as pure and faultless is this: to look after orphans and widows in their distress and to keep oneself from being polluted by the world."</p>
+                        <p class="text-xs mt-2" style="color:#0594b2;">This is our foundation — pure and undefiled faith in action.</p>
+                    </div>
+                </div>
+                <div class="order-1 lg:order-2 flex justify-center">
+                    <div class="grid grid-cols-2 gap-3 max-w-sm">
+                        <div class="rounded-2xl p-4 text-center shadow" style="background-color:#c3d151/20;"><i class="fas fa-hands-helping text-3xl mb-2 block" style="color:#0594b2;"></i><span class="font-bold text-gray-700">+450</span><span class="text-xs block text-gray-500">Lives touched 2024</span></div>
+                        <div class="rounded-2xl p-4 text-center shadow" style="background-color:#c3d151/20;"><i class="fas fa-calendar-alt text-3xl mb-2 block" style="color:#0594b2;"></i><span class="font-bold text-gray-700">12+</span><span class="text-xs block text-gray-500">Outreaches yearly</span></div>
+                        <div class="rounded-2xl p-4 text-center shadow" style="background-color:#c3d151/20;"><i class="fas fa-dove text-3xl mb-2 block" style="color:#0594b2;"></i><span class="font-bold text-gray-700">Youth-led</span><span class="text-xs block text-gray-500">Passionate team</span></div>
+                        <div class="rounded-2xl p-4 text-center shadow" style="background-color:#c3d151/20;"><i class="fas fa-church text-3xl mb-2 block" style="color:#0594b2;"></i><span class="font-bold text-gray-700">Worship</span><span class="text-xs block text-gray-500">Concerts & gatherings</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- UPCOMING EVENTS SECTION (dynamic, easy to update) -->
+    <section id="events" class="py-20 px-5 sm:px-8 max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+            <span class="text-[#0594b2] font-semibold tracking-wide text-sm uppercase bg-[#c3d151]/20 px-4 py-1 rounded-full">Join us</span>
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mt-4">Upcoming Events</h2>
+            <div class="w-20 h-1 mx-auto mt-4 rounded-full" style="background-color:#c3d151;"></div>
+            <p class="text-gray-600 mt-4">Be part of what God is doing through Grace Song Ministries. Mark your calendars!</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Event 1 -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                <div class="p-5 flex items-center gap-4 border-b" style="border-bottom: 2px solid #c3d151;">
+                    <div class="w-16 h-16 rounded-xl flex flex-col items-center justify-center event-date">
+                        <span class="text-2xl font-bold">15</span>
+                        <span class="text-xs uppercase">May</span>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800">Orphanage Visit & Supply Drive</h3>
+                        <p class="text-gray-500 text-sm"><i class="fas fa-map-marker-alt mr-1" style="color:#0594b2;"></i> Morning Star Children's Home</p>
+                    </div>
+                </div>
+                <div class="p-5">
+                    <p class="text-gray-600">Join us as we bring love, gifts, and worship to children. Donations of clothes, food items welcome.</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-xs font-semibold" style="color:#0594b2;"><i class="far fa-clock"></i> 9:00 AM - 2:00 PM</span>
+                        <button class="text-sm font-medium px-4 py-1 rounded-full transition hover:bg-opacity-80" style="background-color:#c3d151; color:#2d2d2d;">Register</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Event 2 -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                <div class="p-5 flex items-center gap-4 border-b" style="border-bottom: 2px solid #c3d151;">
+                    <div class="w-16 h-16 rounded-xl flex flex-col items-center justify-center event-date">
+                        <span class="text-2xl font-bold">28</span>
+                        <span class="text-xs uppercase">May</span>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800">Worship Night & Evangelism</h3>
+                        <p class="text-gray-500 text-sm"><i class="fas fa-map-marker-alt mr-1" style="color:#0594b2;"></i> City Park Amphitheater</p>
+                    </div>
+                </div>
+                <div class="p-5">
+                    <p class="text-gray-600">An evening of praise, worship, and outreach. Free entry, everyone welcome. Bring your friends!</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-xs font-semibold" style="color:#0594b2;"><i class="far fa-clock"></i> 5:00 PM - 8:30 PM</span>
+                        <button class="text-sm font-medium px-4 py-1 rounded-full transition hover:bg-opacity-80" style="background-color:#c3d151; color:#2d2d2d;">I'm coming</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Event 3 -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                <div class="p-5 flex items-center gap-4 border-b" style="border-bottom: 2px solid #c3d151;">
+                    <div class="w-16 h-16 rounded-xl flex flex-col items-center justify-center event-date">
+                        <span class="text-2xl font-bold">10</span>
+                        <span class="text-xs uppercase">Jun</span>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800">Widows' Fellowship & Lunch</h3>
+                        <p class="text-gray-500 text-sm"><i class="fas fa-map-marker-alt mr-1" style="color:#0594b2;"></i> Grace Community Hall</p>
+                    </div>
+                </div>
+                <div class="p-5">
+                    <p class="text-gray-600">A day to honor and serve widows and widowers in our community with lunch, gifts, and prayer.</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-xs font-semibold" style="color:#0594b2;"><i class="far fa-clock"></i> 11:00 AM - 3:00 PM</span>
+                        <button class="text-sm font-medium px-4 py-1 rounded-full transition hover:bg-opacity-80" style="background-color:#c3d151; color:#2d2d2d;">Volunteer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-8">
+            <p class="text-gray-500 text-sm">Want to add an event or need details? <a href="mailto:gracesongministries7@gmail.com" class="font-semibold" style="color:#0594b2;">Contact us</a></p>
+        </div>
+    </section>
+
+    <!-- PARTNER / DONATE SECTION (simplified, without badges like "Become a partner" in intrusive way) -->
+    <section id="partner" class="py-20 px-5 sm:px-8" style="background: linear-gradient(to bottom right, #f0f9fc, #ffffff);">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800">Join the movement of love</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto mt-4 text-lg">Your generosity helps us visit more orphanages, feed street children, support widows, and expand worship evangelism. Together we transform lives.</p>
+            
+            <div class="mt-10 flex flex-wrap justify-center gap-6">
+                <!-- one-time donation card -->
+                <div class="bg-white rounded-2xl shadow-xl p-7 w-80 card-hover">
+                    <div class="w-16 h-16 rounded-full flex items-center justify-center mx-auto" style="background-color:#c3d151/30;"><i class="fas fa-donate text-2xl" style="color:#0594b2;"></i></div>
+                    <h3 class="text-2xl font-bold mt-4 text-gray-800">Give once</h3>
+                    <p class="text-gray-500 text-sm mt-2">Support an outreach or specific need</p>
+                    <div class="mt-6 space-y-2 text-left text-gray-600 text-sm">
+                        <p><i class="fas fa-baby-carriage w-5" style="color:#0594b2;"></i> Feed & clothe orphans</p>
+                        <p><i class="fas fa-people-arrows w-5" style="color:#0594b2;"></i> Widow care packages</p>
+                        <p><i class="fas fa-guitar w-5" style="color:#0594b2;"></i> Worship equipment</p>
+                    </div>
+                    <button class="mt-6 w-full text-white py-2.5 rounded-xl font-semibold transition flex items-center justify-center gap-2 btn-primary">Donate Securely</button>
+                </div>
+                
+                <!-- monthly partner -->
+                <div class="bg-white rounded-2xl shadow-xl p-7 w-80 card-hover border-2" style="border-color:#c3d151;">
+                    <div class="w-16 h-16 rounded-full flex items-center justify-center mx-auto" style="background-color:#c3d151/30;"><i class="fas fa-users text-2xl" style="color:#0594b2;"></i></div>
+                    <h3 class="text-2xl font-bold mt-4 text-gray-800">Partner monthly</h3>
+                    <p class="text-gray-500 text-sm mt-2">Sustain our mission long-term</p>
+                    <div class="mt-6 space-y-2 text-left text-gray-600 text-sm">
+                        <p><i class="fas fa-calendar-check w-5" style="color:#0594b2;"></i> Monthly outreaches</p>
+                        <p><i class="fas fa-church w-5" style="color:#0594b2;"></i> Evangelism & worship events</p>
+                        <p><i class="fas fa-hands-praying w-5" style="color:#0594b2;"></i> Prayer & impact updates</p>
+                    </div>
+                    <button class="mt-6 w-full text-white py-2.5 rounded-xl font-semibold transition flex items-center justify-center gap-2 btn-primary">Become Partner</button>
+                </div>
+                
+                <!-- Volunteer/other -->
+                <div class="bg-white rounded-2xl shadow-xl p-7 w-80 card-hover">
+                    <div class="w-16 h-16 rounded-full flex items-center justify-center mx-auto" style="background-color:#c3d151/30;"><i class="fas fa-heart text-2xl" style="color:#0594b2;"></i></div>
+                    <h3 class="text-2xl font-bold mt-4 text-gray-800">Join Us</h3>
+                    <p class="text-gray-500 text-sm mt-2">Volunteer or partner with skills</p>
+                    <div class="mt-6 space-y-2 text-left text-gray-600 text-sm">
+                        <p><i class="fas fa-microphone-alt w-5" style="color:#0594b2;"></i> Worship team & singers</p>
+                        <p><i class="fas fa-hand-sparkles w-5" style="color:#0594b2;"></i> Outreach helpers</p>
+                        <p><i class="fas fa-chalkboard-user w-5" style="color:#0594b2;"></i> Mentorship & teaching</p>
+                    </div>
+                    <button class="mt-6 w-full py-2.5 rounded-xl font-semibold transition flex items-center justify-center gap-2" style="background-color:#c3d151; color:#2d2d2d;">Contact Us</button>
+                </div>
+            </div>
+            <p class="text-gray-500 text-xs mt-8">All contributions go directly to community transformation & worship outreach. For inquiries: <a href="mailto:gracesongministries7@gmail.com" class="font-medium" style="color:#0594b2;">gracesongministries7@gmail.com</a></p>
+        </div>
+    </section>
+
+    <!-- Social Media & Footer links -->
+    <footer class="bg-gray-900 text-gray-300 pt-12 pb-6 px-5 sm:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6 border-b border-gray-700 pb-8">
+                <div class="flex items-center gap-3">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%230594b2'/%3E%3Cpath d='M50 20 L65 45 L58 45 L58 70 L42 70 L42 45 L35 45 Z' fill='%23c3d151'/%3E%3Ccircle cx='50' cy='35' r='6' fill='%23ffffff'/%3E%3Ctext x='50' y='88' text-anchor='middle' font-size='10' fill='white' font-weight='bold'%3EGRACE%3C/text%3E%3C/svg%3E" alt="Logo" class="w-10 h-10 rounded-full">
+                    <div>
+                        <p class="text-white font-bold text-xl">Grace Song Ministries</p>
+                        <p class="text-gray-400 text-sm">Love others · Visit orphans & widows · Empower through worship</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 text-2xl">
+                    <a href="#" class="hover:text-[#c3d151] transition"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="hover:text-[#c3d151] transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-[#c3d151] transition"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.tiktok.com/@gracesong.ministr" target="_blank" class="hover:text-[#c3d151] transition"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="flex flex-wrap justify-between items-center mt-6 text-sm">
+                <p>© 2025 Grace Song Ministries — Faith in Action | James 2:17</p>
+                <div class="flex gap-5 mt-3 md:mt-0">
+                    <a href="mailto:gracesongministries7@gmail.com" class="hover:text-[#c3d151] transition"><i class="fas fa-envelope mr-1"></i> gracesongministries7@gmail.com</a>
+                    <a href="#" class="hover:text-[#c3d151] transition">Partner Portal</a>
+                </div>
+            </div>
+            <div class="text-center text-gray-500 text-xs mt-6">"But love others, visit the orphans, visit the prisoners, visit the widows" — dedicated to making our community better through Christ.</div>
+        </div>
+    </footer>
+
+    <!-- minimal javascript for interactive alerts (partner, donate, events) -->
+    <script>
+        document.querySelectorAll('.btn-primary, .btn-outline-teal, .bg-\\[\\#c3d151\\]').forEach(btn => {
+            if(btn.innerText.includes('Donate') || btn.innerText.includes('Partner') || btn.innerText.includes('Become Partner') || btn.innerText.includes('Register') || btn.innerText.includes("I'm coming") || btn.innerText.includes('Volunteer') || btn.innerText.includes('Contact Us')) {
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    alert("💙 Thank you for your heart to support! For partnerships or donations, reach us at gracesongministries7@gmail.com or follow our socials. God bless you richly!");
+                });
+            }
+        });
+        // additional contact button inside partner section
+        const contactFooter = document.querySelector('.bg-gray-900 .hover\\:text-\\[\\#c3d151\\]');
+    </script>
+</body>
+</html>
